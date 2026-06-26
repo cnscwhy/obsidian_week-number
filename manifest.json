@@ -1,0 +1,9 @@
+{
+  "id": "week-number",
+  "name": "Week Number",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Shows the current ISO week number in the status bar.",
+  "author": "cnscw",
+  "isDesktopOnly": false
+}
